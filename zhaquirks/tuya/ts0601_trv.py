@@ -1685,13 +1685,13 @@ class SiterwellGS361_Type2(TuyaThermostat):
         #  output_clusters=[10, 25]>
         MODELS_INFO: [
             ("_TZE200_jeaxp72v", "TS0601"),
-            ("_TZE200_kfvq6avy", "TS0601"),
+            ("_TZE200_kfvq6avy", "TS0601"),  # Revolt NX-4911
             ("_TZE200_zivfvd7h", "TS0601"),
-            ("_TZE200_hhrtiq0x", "TS0601"),
-            ("_TZE200_ps5v5jor", "TS0601"),
+            ("_TZE200_hhrtiq0x", "TS0601"),  # Nedis SmartLife Radiator Control ZBHTR10WT
+            ("_TZE200_ps5v5jor", "TS0601"),  # Unitec 30946
             ("_TZE200_owwdxjbx", "TS0601"),
-            ("_TZE200_8daqwrsj", "TS0601"),
-            ("_TZE200_czk78ptr", "TS0601"),
+            ("_TZE200_8daqwrsj", "TS0601"),  # Alecto SMART-HEAT10
+            ("_TZE200_czk78ptr", "TS0601"),  # TCP Smart TBUWTRV
             ("_TZE200_2cs6g9i7", "TS0601"),  # Brennenstuhl Zigbee Connect 01
             ("_TZE200_lrznf59v", "TS0601"),
             ("_TZE200_04yfvweb", "TS0601"),  # Appartme APRM-04-001
